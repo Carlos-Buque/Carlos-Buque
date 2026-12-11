@@ -2,7 +2,7 @@
 
 ## Who I am
 
-I'm an Informatics Engineering student at ISCTEM, in Maputo, Mozambique, passionate about technology, continuous learning, and building things that create real value.
+I'm a Junior Developer and Informatics Engineering student at ISCTEM, in Maputo, Mozambique. I work with Java, Python and SQL, and I'm passionate about building things that create real value.
 
 Beyond technology, I'm deeply interested in entrepreneurship, business, personal development, fitness, and understanding how things work. I believe growth comes from curiosity, discipline, consistency, and the willingness to step outside your comfort zone.
 
@@ -34,3 +34,10 @@ I'm constantly learning, exploring ideas, developing projects, and challenging m
 - 📧 Email: [carlsbuque@gmail.com]
 
 Building skills, creating opportunities, and working towards independence.
+
+
+
+- 📸 Instagram: [@cabbuq](https://instagram.com/cabbuq)
+- 💬 WhatsApp: [Send me a message](https://wa.me/258866166875)
+- 💼 LinkedIn: [https://www.linkedin.com/in/carlos-buque]
+- 📧 Email: [carlsbuque@gmail.com]
