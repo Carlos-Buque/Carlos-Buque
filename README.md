@@ -30,7 +30,7 @@ I'm constantly learning, exploring ideas, developing projects, and challenging m
 
 - 📸 Instagram: [@cabbuq](https://instagram.com/cabbuq)
 - 💬 WhatsApp: [Send me a message](https://wa.me/258866166875)
-- 💼 LinkedIn: [your link here]
+- 💼 LinkedIn: [https://www.linkedin.com/in/carlos-buque]
 - 📧 Email: [carlsbuque@gmail.com]
 
 Building skills, creating opportunities, and working towards independence.
